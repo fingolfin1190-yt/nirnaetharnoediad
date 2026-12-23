@@ -1,0 +1,58 @@
+:root{--navy:#C0C0C0;--blue:#760000;--blue2:#A80000;--gold:#FAA102;--gold2:#E36405;--white:#808080;--muted:#666;--green:#26734d;--red:#A80000;--panel:#fff;--line:#d5d5d5}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:linear-gradient(135deg,#fff 0%,#f4f4f4 52%,#dedede 100%);color:var(--white);font-family:Arial,Helvetica,sans-serif}
+.shell{width:min(1120px,94vw);margin:0 auto;padding:24px 0 42px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px;padding:12px 18px;background:#fff;border:1px solid #d6d6d6;border-radius:16px;box-shadow:0 8px 24px #0000000c}
+.brand{display:flex;align-items:center;gap:14px;font-weight:900;letter-spacing:.08em;color:#808080;font-size:.88rem;text-transform:uppercase}
+.brand-logo{max-height:62px;max-width:min(290px,48vw);object-fit:contain}
+.top-links a{color:#760000;font-size:.9rem;font-weight:700;text-decoration:none;margin-left:16px}.top-links a:hover{color:#E36405}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:20px;align-items:start}
+.stage,.ladder,.editor-card{background:#fff;border:1px solid #d0d0d0;box-shadow:0 16px 42px #00000012;border-radius:18px}
+.stage{padding:clamp(20px,4vw,42px);min-height:560px;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.eyebrow{color:#E36405;font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}
+.hero-title{font-size:clamp(2rem,5vw,3.5rem);line-height:1.08;margin:14px 0;color:#760000;text-shadow:0 2px 0 #c0c0c055}
+.lead{color:#666;line-height:1.65;max-width:620px;margin:0 auto 26px}
+.btn{border:0;border-radius:999px;padding:13px 24px;font-weight:800;cursor:pointer;background:linear-gradient(180deg,#ffc04d,#FAA102);color:#760000;box-shadow:0 5px 0 #b66b00;transition:transform .12s}.btn:hover{transform:translateY(-2px)}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.btn.secondary{background:linear-gradient(180deg,#A80000,#760000);color:#fff;box-shadow:0 4px 0 #510000;border:1px solid #760000}
+.question-number{color:#E36405;font-size:.85rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.question{font-size:clamp(1.35rem,3vw,2rem);line-height:1.35;margin:16px auto 28px;max-width:760px;color:#760000}
+.answers{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:760px;width:100%;margin:0 auto}
+.answer{background:linear-gradient(135deg,#A80000,#760000);border:1px solid #760000;border-radius:12px;padding:16px;text-align:left;color:#fff;cursor:pointer;min-height:68px;font-size:1rem;display:flex;gap:12px;align-items:center}
+.answer:hover:not(:disabled){border-color:#FAA102;background:linear-gradient(135deg,#E36405,#A80000)}.answer:disabled{cursor:default}.answer .letter{color:#ffc04d;font-weight:900}
+.answer.correct{background:#26734d;border-color:#1d5c3d}.answer.wrong{background:#760000;border-color:#E36405}.answer.hidden-answer{visibility:hidden}
+.controls{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:24px 0 4px}
+.joker{padding:10px 15px;border-radius:999px;border:1px solid #A80000;background:#fff;color:#760000;cursor:pointer;font-weight:800}.joker:hover:not(:disabled){background:#fff2df;border-color:#E36405}.joker:disabled{opacity:.35;cursor:not-allowed}
+.feedback{min-height:30px;margin:18px auto 0;font-weight:700;color:#666}.feedback.good{color:#26734d}.feedback.bad{color:#A80000}
+.ladder{padding:18px 14px}.ladder h3{text-align:center;color:#760000;margin:2px 0 14px;font-size:1rem;letter-spacing:.08em}
+.prize{display:flex;justify-content:space-between;align-items:center;padding:9px 10px;border-radius:8px;color:#666;font-weight:700;font-size:.92rem}.prize.current{background:linear-gradient(90deg,#FAA102,#ffc85f);color:#760000}.prize.passed{color:#A80000}.prize small{opacity:.7}
+.hidden{display:none!important}.notice{font-size:.82rem;color:#777;margin-top:18px}
+.admin-wrap{max-width:900px;margin:0 auto}.admin-head{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px}.admin-head h1{margin:0;color:#760000}
+.editor-card{padding:22px;margin:16px 0}.editor-card h2{color:#760000;font-size:1.12rem;margin:0 0 16px}
+.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:.86rem;color:#666;font-weight:700}
+.field input,.field textarea,.field select{width:100%;border:1px solid #c8c8c8;background:#fff;color:#555;border-radius:8px;padding:11px;font:inherit}.field textarea{min-height:76px;resize:vertical}
+.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.question-editor{border:1px solid #d5d5d5;border-radius:12px;padding:16px;margin:14px 0;background:#fafafa}
+.question-editor h3{margin:0 0 10px;color:#A80000}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.status{color:#26734d;min-height:22px;font-size:.9rem}.small{font-size:.82rem;color:#777;line-height:1.5}
+.inline-check{display:flex;align-items:center;gap:9px;color:#666;margin:10px 0}.inline-check input{width:auto}.split{display:flex;justify-content:space-between;gap:12px;align-items:center}
+@media(max-width:780px){.layout{grid-template-columns:1fr}.ladder{order:2}.stage{min-height:500px}.ladder{display:grid;grid-template-columns:repeat(2,1fr);gap:4px}.ladder h3{grid-column:1/-1}.answers{grid-template-columns:1fr}.topbar{align-items:flex-start}.field-grid{grid-template-columns:1fr}}
+.audience-title,.phone-title{font-size:1.08rem;font-weight:900;color:#760000;margin:18px 0 12px}
+.poll{width:min(650px,100%);margin:0 auto;text-align:left}.poll-row{margin:12px 0}.poll-label{display:flex;justify-content:space-between;gap:12px;margin-bottom:6px;color:#666;font-size:.92rem}
+.poll-track{height:16px;background:#eee;border:1px solid #ccc;border-radius:20px;overflow:hidden}.poll-bar{height:100%;background:linear-gradient(90deg,#E36405,#FAA102);border-radius:20px;min-width:0;transition:width .5s}
+.phone-choices{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin:12px auto}.phone-choice{display:flex;flex-direction:column;align-items:center;gap:8px;width:135px;padding:12px;border:1px solid #c8c8c8;border-radius:14px;background:#fff;color:#760000;cursor:pointer}.phone-choice:hover{border-color:#E36405;background:#fff8ee}
+.phone-choice img,.avatar-placeholder{width:82px;height:82px;border-radius:50%;object-fit:cover;background:#eee;display:grid;place-items:center;font-size:2rem}
+.phone-result{display:flex;justify-content:center;align-items:center;gap:18px;text-align:left;max-width:560px;margin:12px auto;color:#666}.phone-result img{width:90px;height:90px;border-radius:50%;object-fit:cover}.phone-result p{font-size:1rem;line-height:1.5}
+.voucher-code{font-size:clamp(1.6rem,4vw,2.6rem);font-weight:900;color:#A80000;letter-spacing:.08em;margin:12px}
+.logo-preview{display:none;max-width:280px;max-height:110px;object-fit:contain;margin:8px 0;background:#fff;padding:6px;border:1px solid #ddd;border-radius:8px}
+.contact-editor{border:1px solid #d5d5d5;border-radius:12px;padding:14px;background:#fafafa}.contact-preview{width:84px;height:84px;border-radius:50%;object-fit:cover}
+.sum-line{font-weight:800;color:#26734d;margin:8px 0 18px}.sum-line.invalid-sum{color:#A80000}.question-editor h4{color:#E36405;margin:18px 0 6px}
+.question-editor .toolbar{margin:0}.field input[type=color]{height:46px;padding:4px}
+
+/* Admin usability refinements */
+.admin-wrap .status{font-weight:700;padding:8px 0}.admin-wrap .question-editor .field label{color:#555}.admin-wrap .joker:disabled{opacity:.4}.admin-wrap .field input:focus,.admin-wrap .field textarea:focus,.admin-wrap .field select:focus{outline:2px solid #FAA102;outline-offset:1px}
+
+/* Telefonjoker: immer drei gut sichtbare Auswahlkarten */
+.phone-choices{display:flex!important;justify-content:center;align-items:flex-start;flex-wrap:wrap;gap:14px;width:100%;margin:16px auto 8px}
+.phone-choice{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:10px;width:145px;min-height:150px;padding:14px;background:#fff;border:1px solid #c8c8c8;border-radius:14px;color:#760000;cursor:pointer}
+.phone-choice:hover{border-color:#E36405;box-shadow:0 5px 16px #00000012}
+.phone-choice .phone-avatar,.phone-choice img{display:block;width:92px;height:92px;min-width:92px;border-radius:50%;object-fit:cover;background:#eee;border:2px solid #e5e5e5}
+.phone-choice strong{display:block;max-width:100%;overflow-wrap:anywhere;text-align:center}
