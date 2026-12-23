@@ -56,3 +56,6 @@ body{margin:0;min-height:100vh;background:linear-gradient(135deg,#fff 0%,#f4f4f4
 .phone-choice:hover{border-color:#E36405;box-shadow:0 5px 16px #00000012}
 .phone-choice .phone-avatar,.phone-choice img{display:block;width:92px;height:92px;min-width:92px;border-radius:50%;object-fit:cover;background:#eee;border:2px solid #e5e5e5}
 .phone-choice strong{display:block;max-width:100%;overflow-wrap:anywhere;text-align:center}
+
+/* Deutlich sichtbarer Zustand für Joker, die im aktuellen Durchgang verbraucht sind */
+.joker.used,.joker:disabled{opacity:.42;cursor:not-allowed;filter:grayscale(.45)}
